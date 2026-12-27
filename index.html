@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuan Pucok · Sistem POS Kasir UMKM — Hi-Fi Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,700&family=Space+Mono:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+  <div id="viewport">
+    <div id="stageWrap">
+      <div id="stage">
+        <div id="app"></div>
+      </div>
+    </div>
+  </div>
+
+  <aside id="mapDrawer" aria-label="Peta layar prototipe">
+    <div class="map-head">
+      <div>
+        <div class="map-kicker">PROTOTIPE HI-FI · 25 LAYAR</div>
+        <div class="map-title">Peta Layar</div>
+      </div>
+      <button class="map-close" type="button" data-act="map-close" aria-label="Tutup peta layar">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="map-hint">Lompat langsung ke layar mana pun. Status transaksi &amp; stok mengikuti simulasi Anda.</div>
+    <div class="map-list" id="mapList"></div>
+    <div class="map-foot">
+      <button type="button" class="map-reset" data-act="reset-demo">Reset Simulasi ke Kondisi Awal</button>
+    </div>
+  </aside>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/stock.js"></script>
+  <script src="assets/js/recap.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
